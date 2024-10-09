@@ -1,0 +1,4 @@
+  * [Home](https://github.com/TIS2024-FMFI/sailing-simulator/wiki)
+  * [Katalóg požiadaviek](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/Katal%C3%B3g-po%C5%BEiadaviek)
+  * Stretnutia
+    * [1. tímove stretnutie (6.10.2024)](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/1.-t%C3%ADmove-stretnutie-(6.10.2024))
