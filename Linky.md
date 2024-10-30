@@ -8,7 +8,9 @@ Linky na rozpracované projekty. <br/>
 
 
 [UML COMPONENT DIAGRAM](https://lucid.app/lucidchart/4a8a2af1-ba40-4b48-bcb6-f947919a5463/edit?viewport_loc=-29%2C-221%2C2041%2C1002%2C0_0&invitationId=inv_c0c252e9-c0fb-4f11-a53b-d8d97d32e27a)
-![Blank diagram](https://github.com/user-attachments/assets/cb99c07c-be65-4f3e-90ee-35cf5088a7f1)
+![Blank diagram](https://github.com/user-attachments/assets/21ce3d24-0c8a-4997-82fa-5198a9bad415)
+
+
 
 [UML STATE DIAGRAM](https://lucid.app/lucidchart/9582fdb0-2e45-42cf-a96a-22441700c529/edit?viewport_loc=342%2C123%2C2930%2C1594%2CHWEp-vi-RSFO&invitationId=inv_4cf4902a-30d3-45e5-b547-188cf938ac6c)
 ![UML class(1)](https://github.com/user-attachments/assets/1162baea-d44c-4abe-93e3-fa8383eb4a4c)
