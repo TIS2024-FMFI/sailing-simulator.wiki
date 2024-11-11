@@ -1,5 +1,5 @@
   * [Home](https://github.com/TIS2024-FMFI/sailing-simulator/wiki)
-  * [Katalóg požiadaviek](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/Katal%C3%B3g-po%C5%BEiadaviek)
+  * [Katalóg požiadaviek](https://liveuniba-my.sharepoint.com/:w:/g/personal/kuklicova3_uniba_sk/EbA7jGtCKE5NirR75QQBKXsBU_OHQD42_m11XyMfqhOpMQ?e=cCbN6r)
   * [Návrh](https://liveuniba-my.sharepoint.com/:w:/g/personal/kuklicova3_uniba_sk/Ec7o86eaT6JPhiNaAtkUqs8BLWCEjn5bDceDXOnCDJjkdA)
   * [Linky](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/Linky)
   * Stretnutia
