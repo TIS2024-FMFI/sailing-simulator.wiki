@@ -15,3 +15,4 @@
     * [8. tímové stretnutie (26.11.2024)](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/8.-t%C3%ADmov%C3%A9-stretnutie-(26.11.2024))
     * [9. tímové stretnutie (3.12.2024)](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/9.-t%C3%ADmov%C3%A9-stretnutie-(3.12.2024))
     * [10. tímové stretnutie (10.12.2024)](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/10.-t%C3%ADmov%C3%A9-stretnutie-(10.12.2024))
+    * [11. tímové stretnutie (17.12.2024)](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/11.-t%C3%ADmov%C3%A9-stretnutie-(17.12.2024))
