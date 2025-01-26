@@ -4,6 +4,7 @@
   * [Fyzikálne Rovnice](https://github.com/user-attachments/files/18169203/fyzikalneRovnice.pdf)
   * [Testovacie Scénare](https://liveuniba-my.sharepoint.com/:w:/g/personal/tomasik20_uniba_sk/EXuyUs1FkPRPiIAgayUOsSMBc3cRak-I9dNwDcd3Pd0n5g?e=f4tXyJ)
   * [Dokumentácia](https://liveuniba-my.sharepoint.com/:w:/g/personal/tomasik20_uniba_sk/EeE3O97X9npOiir-D5MdIJgBCtXQ3VRnsCxQ-B2DCGg1CA)
+  * [Final .exe súbor](https://drive.google.com/file/d/1beEnLZLuiFTI0TX1iIIQyBXvVlOgl6RB/view?usp=drive_link)
 
   * [GUI a UML diagramy](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/Linky)
   * Stretnutia
