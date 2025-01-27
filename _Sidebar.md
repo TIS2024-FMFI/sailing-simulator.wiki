@@ -5,7 +5,7 @@
   * [Testovacie Scénare](https://liveuniba-my.sharepoint.com/:w:/g/personal/tomasik20_uniba_sk/EXuyUs1FkPRPiIAgayUOsSMBc3cRak-I9dNwDcd3Pd0n5g?e=f4tXyJ)
   * [Dokumentácia](https://liveuniba-my.sharepoint.com/:w:/g/personal/tomasik20_uniba_sk/EeE3O97X9npOiir-D5MdIJgBCtXQ3VRnsCxQ-B2DCGg1CA)
   * [GUI a UML diagramy](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/Linky)
-  * [Final .exe súbor](https://drive.google.com/file/d/1beEnLZLuiFTI0TX1iIIQyBXvVlOgl6RB/view?usp=drive_link)
+  * [Final .exe súbor](https://drive.google.com/file/d/1wj9Iy4FRA__A8lZtbvUN2JhIpceuZz2R/view?usp=sharing)
   * Stretnutia
     * [1. tímové stretnutie (6.10.2024)](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/1.-t%C3%ADmove-stretnutie-(6.10.2024))
     * [2. tímové stretnutie (11.10.2024)](https://github.com/TIS2024-FMFI/sailing-simulator/wiki/2.-tímove-stretnutie-(11.10.2024))
